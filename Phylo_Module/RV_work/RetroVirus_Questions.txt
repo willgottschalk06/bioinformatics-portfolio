@@ -1,0 +1,5 @@
+Retrovirus RV Sequence 
+
+The data was a number of retrovirus sequences from different types of fish.
+The data was then turned into a matrix and a neighbor joining tree and a number of varying models which were than compared to see the best model with AIC.
+The outcome showed JTT as the best model for our data

@@ -1,0 +1,12 @@
+Questions 
+
+4A. The beginning of most the sequences is the same apart from the yeast. 
+4B. The horse and the donkey seem to be the two most similar which makes sense from my general knowledge. Yeast is the most distinct which also makes sense just thinking about what yeast is.
+5A. The PhyML is character based 
+5B. LG model is a amino acid replacement estimate for evolutionary time
+5C. The choice of model can affect what becomes a node and the distances.
+
+What I did:
+The data used was blast sequences from the cytochrome c found in the mitochondria or a number of different species.
+The sequences were put through clustal omega and were compared between all of them. 
+These were than taken and turned into a phylogenetic tree using an LG model showing bootstrap values sharing the connection between the different animals genomes.

@@ -1,0 +1,42 @@
+>XP_002713768.1 cytochrome c [Oryctolagus cuniculus]
+MGDVEKGKKIFVQKCAQCHTVEKGGKHKTGPNLHGLFGRKTGQAVGFSYTDANKNKGITWGEDTLMEYLENPKKYIPGTK
+MIFAGIKKKNERADLIAYLKKATNE
+>XP_028701781 cytochrome c [Macaca mulatta].
+mgdvekgkki fimkcsqcht vekggkhktg pnlhglfgrk tgqapgysyt aanknkgitw
+gedtlmeyle npkkyipgtk mifvgikkke eradliaylk katne
+>NP_001183974 cytochrome c [Canis Lupis Familiaris>].
+mgdvekgkki fvqkcaqcht vekggkhktg pnlhglfgrk tgqapgfsyt danknkgitw
+geetlmeyle npkkyipgtk mifagikktg eradliaylk katke
+>NP_001157486 cytochrome c [Equus caballus].
+mgdvekgkki fvqkcaqcht vekggkhktg pnlhglfgrk tgqapgftyt danknkgitw
+keetlmeyle npkkyipgtk mifagikkkt eredliaylk katne
+>XP_014694487 cytochrome c [Equus asinus].
+mgdvekgkki fvqkcaqcht vekggkhktg pnlhglfgrk tgqapgfsyt danknkgitw
+keetlmeyle npkkyipgtk mifagikkkt eredliaylk katne
+>NP_001123442 cytochrome c [Sus scrofa].
+mgdvekgkkifvqkcaqchtvekggkhktgpnlhglfgrktgqapgfsyt
+danknkgitwgeetlmeylenpkkyipgtkmifagikkkgeredliaylkkatne
+>Kangaroo
+MGDVEKGKKIFVQKCAQCHTVEKGGKHKTGPNLNGIFGRKTGQAPGFTYTDANKNKGIIW 
+GEDTLMEYLENPKKYIPGTKMIFAGIKKKGERADLIAYLKKATNE
+>XP_064907420 cytochrome c [Columba livia].
+mgdiekgkkifvqkcsqchtvekggkhktgpnlhglfgrktgqaegfsytdanknk
+gitwgedtlmeylenpkkyipgtkmifagikkkaeradliaylkqatak
+> XP_027303674 cytochrome c [Anas platyrhynchos].
+mgdvekgkkifvqkcsqchtvekggkhktgpnlhglfgrktgqaegfsytdanknk
+gitwgedtlmeylenpkkyipgtkmifagikkkseradliaylkdatak
+>NP_001072946 cytochrome c [Gallus gallus].
+mgdiekgkkifvqkcsqchtvekggkhktgpnlhglfgrktgqaegfsytdanknk
+gitwgedtlmeylenpkkyipgtkmifagikkkservdliaylkdatsk
+>XP_009324002 cytochrome c [Pygoscelis adeliae].
+mgdiekgkkifvqkcsqchtvekggkhktgpnlhglfgrktgqaegfsytdanknk
+gitwgedtlmeylenpkkyipgtkmifagikkkseradliaylkdatsk
+>XP_005290933 cytochrome c [Chrysemys picta bellii].
+mgdiekgkkifvqkcaqchtvekggkhktgpnlngligrktgqaagfsyteanknk
+gitwgeetlmeylenpkkyipgtkmifagikkkteradliaylkdatsk
+>XP_039197993 cytochrome c isoform X2 [Crotalus tigris].
+mgdvekgkkifsmkcgtchtveeggkhktgpnlhglfgrktgqavgysytaanknk
+giiwgddtlmeylenpkkyipgtkmvftglkskkertdliaylkeatak
+>NP_012582 cytochrome c isoform 1 [Saccharomyces cerevisiae S288C].
+mtefkagsakkgatlfktrclqchtvekggphkvgpnlhgifgrhsgqaegysytdanikkn
+vlwdennmseyltnpkkyipgtkmafgglkkekdrndlitylkkace
